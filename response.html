@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk — Klub Nuka</title>
+    <meta name="csrf-token" content="bkOoGvKuQIO6XA6Rvx2rispBK23uAEKAhX7GVHag">
+    <script type="module" src="http://[::1]:5173/@vite/client"></script><link rel="stylesheet" href="http://[::1]:5173/resources/css/app.css" /><script type="module" src="http://[::1]:5173/resources/js/app.js"></script></head>
+<body class="font-body antialiased">
+
+<div class="min-h-screen grid grid-cols-2">
+
+    
+    <div class="bg-olive relative overflow-hidden flex flex-col justify-between p-16">
+
+        
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-32 -right-32 w-96 h-96 bg-olive-mid/30 rounded-full"></div>
+            <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-white/[.03] rounded-full"></div>
+        </div>
+
+        
+        <div class="relative z-10">
+            <a href="http://127.0.0.1:8000"
+               class="font-display text-3xl font-normal text-white/90 tracking-wide">
+                nuka
+            </a>
+        </div>
+
+        
+        <div class="relative z-10">
+            <div>
+    <h1 class="font-display text-5xl font-light leading-tight text-white/85 mb-5">
+        Monitor<br>
+        <em class="italic font-light">Kesehatan</em><br>
+        Anda.
+    </h1>
+    <p class="text-sm text-white/40 font-light leading-relaxed max-w-xs">
+        Platform monitoring berbasis data dari Cafe Herbalife Jambi.
+        Setiap angka adalah langkah menuju diri terbaik Anda.
+    </p>
+</div>
+        </div>
+
+        
+        <div class="relative z-10 space-y-3.5">
+                        <div class="flex items-center gap-3.5 text-white/55 text-sm font-light">
+                <div class="w-7 h-7 shrink-0 border border-white/15 rounded-lg
+                            flex items-center justify-center">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                        <path d="M2 6.5l3 3 6-6" stroke="rgba(255,255,255,.6)"
+                              stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                Dashboard progres kesehatan real-time
+            </div>
+                        <div class="flex items-center gap-3.5 text-white/55 text-sm font-light">
+                <div class="w-7 h-7 shrink-0 border border-white/15 rounded-lg
+                            flex items-center justify-center">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                        <path d="M2 6.5l3 3 6-6" stroke="rgba(255,255,255,.6)"
+                              stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                Kalkulasi BMI &amp; BMR otomatis
+            </div>
+                        <div class="flex items-center gap-3.5 text-white/55 text-sm font-light">
+                <div class="w-7 h-7 shrink-0 border border-white/15 rounded-lg
+                            flex items-center justify-center">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                        <path d="M2 6.5l3 3 6-6" stroke="rgba(255,255,255,.6)"
+                              stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                Rapor kesehatan mingguan (PDF)
+            </div>
+                        <div class="flex items-center gap-3.5 text-white/55 text-sm font-light">
+                <div class="w-7 h-7 shrink-0 border border-white/15 rounded-lg
+                            flex items-center justify-center">
+                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                        <path d="M2 6.5l3 3 6-6" stroke="rgba(255,255,255,.6)"
+                              stroke-width="1.5" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                Dipantau Coach berpengalaman
+            </div>
+                    </div>
+    </div>
+
+    
+    <div class="bg-cream flex items-center justify-center p-16 overflow-y-auto">
+        <div class="w-full max-w-sm">
+            
+
+<h2 class="font-display text-[34px] font-normal text-olive mb-1">
+    Selamat Datang
+</h2>
+<p class="text-sm text-stone font-light mb-9">
+    Masuk untuk melanjutkan perjalanan sehat Anda
+</p>
+
+
+
+
+<form method="POST" action="http://127.0.0.1:8000/login" class="space-y-5">
+    <input type="hidden" name="_token" value="bkOoGvKuQIO6XA6Rvx2rispBK23uAEKAhX7GVHag" autocomplete="off">
+    
+    <div>
+        <label class="form-label">Alamat Email</label>
+        <input
+            type="email"
+            name="email"
+            value=""
+            placeholder="nama@email.com"
+            autocomplete="email"
+            class="form-input "
+            required
+        >
+            </div>
+
+    
+    <div>
+        <label class="form-label">Password</label>
+        <input
+            type="password"
+            name="password"
+            placeholder="Masukkan password"
+            autocomplete="current-password"
+            class="form-input "
+            required
+        >
+            </div>
+
+    
+    <div class="flex justify-between items-center">
+        <label class="flex items-center gap-2 text-sm text-stone cursor-pointer">
+            <input type="checkbox" name="remember" class="accent-olive">
+            Ingat saya
+        </label>
+        <a href="#" class="text-sm text-olive font-medium hover:text-olive-mid">
+            Lupa password?
+        </a>
+    </div>
+
+    
+    <button type="submit"
+            class="w-full py-3.5 bg-olive text-white font-semibold text-sm
+                   rounded-lg tracking-wide shadow-olive/25 shadow-lg
+                   hover:bg-olive-mid transition-all duration-200 hover:-translate-y-0.5">
+        Masuk
+    </button>
+</form>
+
+
+<div class="flex items-center gap-3 my-6">
+    <div class="flex-1 h-px bg-cream-deep"></div>
+    <span class="text-xs text-stone">atau</span>
+    <div class="flex-1 h-px bg-cream-deep"></div>
+</div>
+
+
+<p class="text-center text-sm text-stone">
+    Belum punya akun?
+    <a href="http://127.0.0.1:8000/register"
+       class="text-olive font-semibold hover:text-olive-mid">
+        Daftar sekarang
+    </a>
+</p>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
